@@ -1,0 +1,9 @@
+const PAYMENT_STATUSES = {
+  INITIATED: 'INITIATED',
+  SUCCEEDED: 'SUCCEEDED',
+  FAILED: 'FAILED',
+};
+
+module.exports = {
+  PAYMENT_STATUSES,
+};

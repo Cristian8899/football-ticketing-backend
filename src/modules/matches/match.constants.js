@@ -1,0 +1,10 @@
+const MATCH_STATUSES = {
+  SCHEDULED: 'SCHEDULED',
+  LIVE: 'LIVE',
+  FINISHED: 'FINISHED',
+  CANCELED: 'CANCELED',
+};
+
+module.exports = {
+  MATCH_STATUSES,
+};
